@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#080b12" />
+  <title>APEX RUSH — Racing Experience</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#"><span class="brand-mark">A</span><span>APEX<span class="brand-light">RUSH</span></span></a>
+      <div class="top-meta"><span class="live-dot"></span> ARCADE MODE <span class="meta-divider">/</span> BUILD 01.26</div>
+      <button class="sound-toggle" id="soundToggle" aria-label="Toggle sound">♫ <span>SOUND</span></button>
+    </header>
+    <section class="game-layout">
+      <aside class="side-panel">
+        <p class="eyebrow">THE OPEN ROAD</p>
+        <h1>OWN<br>THE <em>RACE.</em></h1>
+        <p class="intro">Push your limits. Dodge traffic. Chase the perfect run.</p>
+        <div class="stat-card">
+          <span class="stat-label">BEST DISTANCE</span>
+          <strong id="bestDistance">0000 <small>M</small></strong>
+          <div class="stat-line"><span></span></div>
+          <span class="stat-foot">YOUR PERSONAL RECORD</span>
+        </div>
+        <div class="controls-card">
+          <span class="stat-label">CONTROLS</span>
+          <div class="control-row"><kbd>←</kbd><kbd>→</kbd><span>STEER</span></div>
+          <div class="control-row"><kbd>W</kbd><kbd>↑</kbd><span>ACCELERATE</span></div>
+          <div class="control-row"><kbd>S</kbd><kbd>↓</kbd><span>BRAKE</span></div>
+          <div class="control-row"><kbd>SPACE</kbd><span>PAUSE / RESUME</span></div>
+        </div>
+        <p class="side-note">DESIGNED FOR THE FEARLESS <span>© 2026 APEX RUSH</span></p>
+      </aside>
+      <section class="game-stage">
+        <div class="stage-top">
+          <div><span class="stage-kicker">TRACK 01</span><strong>NEON COAST</strong></div>
+          <div class="weather"><span>☀</span> CLEAR <b>•</b> 24°C</div>
+        </div>
+        <div class="canvas-wrap">
+          <canvas id="gameCanvas" aria-label="Racing game"></canvas>
+          <div class="hud">
+            <div class="hud-box"><span>SPEED</span><strong id="speed">000</strong><small>KM/H</small></div>
+            <div class="hud-center"><span>RUN DISTANCE</span><strong id="distance">0000 <small>M</small></strong></div>
+            <div class="hud-box hud-right"><span> SCORE</span><strong id="score">000000</strong><small>PTS</small></div>
+          </div>
+          <div class="overlay" id="overlay">
+            <div class="overlay-content">
+              <span class="overlay-tag" id="overlayTag">READY WHEN YOU ARE</span>
+              <h2 id="overlayTitle">START YOUR<br><em>ENGINE.</em></h2>
+              <p id="overlayText">The road is yours. How far can you go?</p>
+              <button class="primary-btn" id="startBtn">START RACE <span>→</span></button>
+              <div class="overlay-hint">USE ARROW KEYS OR WASD TO DRIVE</div>
+            </div>
+          </div>
+          <div class="pause-chip" id="pauseChip">PAUSED — PRESS SPACE TO RESUME</div>
+        </div>
+        <div class="stage-bottom">
+          <div class="status"><span class="live-dot"></span><span id="statusText">ENGINE STANDBY</span></div>
+          <div class="progress-track"><span id="progressBar"></span></div>
+          <div class="lap-label">ENDLESS RUN <b>∞</b></div>
+        </div>
+      </section>
+    </section>
+    <footer class="footer"><span>APEX RUSH <b>—</b> BUILT FOR SPEED</span><span>HTML · CSS · JAVASCRIPT <b>///</b> NO DOWNLOAD REQUIRED</span></footer>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
